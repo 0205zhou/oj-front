@@ -12,7 +12,8 @@ module.exports = defineConfig({
   devServer: {
     proxy: {
       '/api': {
-        target: 'http://xx.xx.xx.xx:xx',
+        // target: 'http://xx.xx.xx.xx:xx',
+        target: 'http://120.26.7.224:8801',
         changeOrigin: true, // 解决跨域问题
       }
     },

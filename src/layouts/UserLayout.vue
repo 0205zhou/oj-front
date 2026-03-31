@@ -4,15 +4,15 @@
       <a-layout-header class="header">
         <a-space>
           <img src="../assets/xue-logo.svg" class="logo" />
-          <div>雪 OJ</div>
+          <div>北华大学ACM实验室判题系统</div>
         </a-space>
       </a-layout-header>
       <a-layout-content class="content">
         <router-view />
       </a-layout-content>
       <a-layout-footer class="footer">
-        <a href="http://www.snowyee.cn" target="_blank">
-          知识分享 by 程序媛雪儿
+        <a href="http://github.com/0205zhou" target="_blank">
+          作者github
         </a>
       </a-layout-footer>
     </a-layout>

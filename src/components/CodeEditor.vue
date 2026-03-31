@@ -1,14 +1,14 @@
 <template>
   <div
-    id="code-editor"
-    ref="codeEditorRef"
-    style="min-height: 400px; height: 60vh"
+      id="code-editor"
+      ref="codeEditorRef"
+      style="min-height: 400px; height: 60vh"
   />
 </template>
 
 <script setup lang="ts">
 import * as monaco from "monaco-editor";
-import { onMounted, ref, toRaw, withDefaults, defineProps, watch } from "vue";
+import {onMounted, ref, toRaw, withDefaults, defineProps, watch} from "vue";
 
 /**
  * 定义组件属性类型
@@ -62,25 +62,25 @@ const updateEditorContent = (newValue: string) => {
 
 // 监听 props.value 的变化
 watch(
-  () => props.value,
-  (newValue) => {
-    if (codeEditor.value) {
-      updateEditorContent(newValue);
+    () => props.value,
+    (newValue) => {
+      if (codeEditor.value) {
+        updateEditorContent(newValue);
+      }
     }
-  }
 );
 
 // 监听 props.language 的变化
 watch(
-  () => props.language,
-  () => {
-    if (codeEditor.value) {
-      monaco.editor.setModelLanguage(
-        toRaw(codeEditor.value).getModel(),
-        props.language
-      );
+    () => props.language,
+    () => {
+      if (codeEditor.value) {
+        monaco.editor.setModelLanguage(
+            toRaw(codeEditor.value).getModel(),
+            props.language
+        );
+      }
     }
-  }
 );
 
 onMounted(() => {

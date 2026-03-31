@@ -2,7 +2,8 @@ import axios from "axios";
 import { Message } from "@arco-design/web-vue";
 
 const myAxios = axios.create({
-  baseURL: "http://localhost:8101",
+  // baseURL: "http://localhost:8101",
+  baseURL: "",
   timeout: 60000,
   withCredentials: true,
 });

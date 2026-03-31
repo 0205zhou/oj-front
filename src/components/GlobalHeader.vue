@@ -5,7 +5,7 @@
         <a-menu-item key="0" :style="{ padding: 0, marginRight: '38px' }" disabled>
           <div class="title-bar">
             <img class="logo" src="../assets/xue-logo.svg" />
-            <div class="title">雪 OJ</div>
+            <div class="title">北华大学ACM实验室判题</div>
           </div>
         </a-menu-item>
         <a-menu-item v-for="item in visibleRoutes" :key="item.path">
