@@ -12,7 +12,7 @@
       </a-layout-content>
       <a-layout-footer class="footer">
         <a href="http://github.com/0205zhou" target="_blank">
-          作者github
+          作者github:http://github.com/0205zhou
         </a>
       </a-layout-footer>
     </a-layout>

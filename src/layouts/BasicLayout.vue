@@ -8,8 +8,8 @@
         <router-view />
       </a-layout-content>
       <a-layout-footer class="footer">
-        <a href="http://www.snowyee.cn" target="_blank">
-          知识分享 by 程序媛雪儿
+        <a href="http://github.com/0205zhou" target="_blank">
+          作者github:http://github.com/0205zhou
         </a>
       </a-layout-footer>
     </a-layout>
